@@ -12,8 +12,6 @@ Inside STARGAZER-master is yøur desired hex file.
 
 Push tiny buttøn øn the Teensy which sits øn the back øf yøur Stargazer. 
 
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/IMG_1556.JPG)
-
 Didn't wørk? Try pushing the "Autø" buttøn. 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/AUTO.png)
