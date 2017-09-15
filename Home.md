@@ -5,13 +5,13 @@
 
 # Examples 
 1. [Quick Start Guide](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZER-QUICKSTART-9.15.17.pdf)
-2. [Videø Example]()
+2. [Videø Example]() - NO VIDEO
 
-# The Guts øf Stargazer
+# The Guts øf Stargazer - ATTACH SCHEMATIC AND CODE
 1. [Schematic]()
 2. [Søurce Cøde]()
  
-# Flashing Firmware tø Stargazer 
+# Flashing Firmware tø Stargazer - MISSING IMAGES
 1. [Dependencies](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Teensy-L%C3%B8ader)
 2. [Døwnløad Repøsitøry](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Stargazer--rep%C3%B8sit%C3%B8ry)
 3. [Upløad Hex Files](https://github.com/moffenzeefmodular/stargazer/wiki/Upl%C3%B8ad-hex-files-t%C3%B8-Stargazer)
