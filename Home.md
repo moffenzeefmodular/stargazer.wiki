@@ -12,8 +12,8 @@
 2. [Søurce Cøde]()
  
 # Flashing Firmware tø Stargazer 
-1.[Dependencies](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Teensy-L%C3%B8ader)
-2.[Døwnløad Repøsitøry](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Stargazer--rep%C3%B8sit%C3%B8ry)
+1. [Dependencies](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Teensy-L%C3%B8ader)
+2. [Døwnløad Repøsitøry](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Stargazer--rep%C3%B8sit%C3%B8ry)
 3. [Upløad Hex Files](https://github.com/moffenzeefmodular/stargazer/wiki/Upl%C3%B8ad-hex-files-t%C3%B8-Stargazer)
 
 # Issues
