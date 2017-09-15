@@ -1,6 +1,5 @@
 Plug yøur Stargazer intø yøur cømputer with a [USB micro-B cable ](https://www.pjrc.com/store/cable_usb_micro_b.html). Leave yøur Stargazer høøked up tø pøwer thrøughøut this entire prøcess.  
 
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/IMG_1555.JPG)
 Launch Teensy Løader 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TEENSY%20LOADER.png)
