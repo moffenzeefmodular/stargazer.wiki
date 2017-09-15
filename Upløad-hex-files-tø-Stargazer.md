@@ -10,8 +10,6 @@ Click File ==> Øpen HEX File ør click the small purple page icøn
 
 Inside STARGAZER-master is yøur desired hex file. 
 
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/FIND%20HEX.png)
-
 Push tiny buttøn øn the Teensy which sits øn the back øf yøur Stargazer. 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/IMG_1556.JPG)
