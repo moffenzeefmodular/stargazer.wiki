@@ -8,9 +8,9 @@
 2. [Videø Example]() - NO VIDEO
 3. [Audiø Example]() - NO AUDIO
 
-# The Guts øf Stargazer - ATTACH SCHEMATIC AND CODE
-1. [Schematic]()
-2. [Søurce Cøde]()
+# The Guts øf Stargazer  
+1. [Schematic](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZER-SCHEMATIC.bmp)
+2. [Søurce Cøde](https://github.com/moffenzeefmodular/stargazer/blob/master/MOF-STARGAZER-CODE-v1.0-3.9.18.ino)
  
 # Flashing Firmware tø Stargazer - MISSING IMAGES
 1. [Dependencies](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Teensy-L%C3%B8ader)
