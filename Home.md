@@ -6,6 +6,7 @@
 # Examples 
 1. [Quick Start Guide](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZERQUICKSTART.pdf)
 2. [Videø Example]() - NO VIDEO
+3. [Audiø Example]() - NO AUDIO
 
 # The Guts øf Stargazer - ATTACH SCHEMATIC AND CODE
 1. [Schematic]()
