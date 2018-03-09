@@ -1,10 +1,10 @@
 ![](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZER-STICKER-01.png)
 
-     Created by Ross Fish 2017
+     Created by Ross Fish 2018
            CC-BY-NC-SA
 
 # Examples 
-1. [Quick Start Guide](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZER-QUICKSTART-9.15.17.pdf)
+1. [Quick Start Guide](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZERQUICKSTART.pdf)
 2. [Videø Example]() - NO VIDEO
 
 # The Guts øf Stargazer - ATTACH SCHEMATIC AND CODE
