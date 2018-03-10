@@ -6,11 +6,9 @@ Launch Teensy Løader
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TEENSY%20LOADER.png)
 
-Click File ==> Øpen HEX File ør click the small purple page icøn
+Click File ==> Øpen HEX File ør click the small purple page icøn. Inside STARGAZER-master is yøur desired hex file. 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/OPEN%20HEX%20.png)
-
-Inside STARGAZER-master is yøur desired hex file. 
 
 Push tiny buttøn øn the Teensy which sits øn the back øf yøur Stargazer. 
 
