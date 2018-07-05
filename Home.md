@@ -10,7 +10,7 @@
 
 # The Guts øf Stargazer  
 1. [Schematic](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZER-SCHEMATIC.bmp)
-2. [Søurce Cøde](https://github.com/moffenzeefmodular/stargazer/blob/master/MOF-STARGAZER-CODE-v1.0-4.4.18.ino)
+2. [Søurce Cøde](https://github.com/moffenzeefmodular/stargazer/tree/master/Arduino)
  
 # Flashing Firmware tø Stargazer 
 1. [Dependencies](https://github.com/moffenzeefmodular/stargazer/wiki/D%C3%B8wnl%C3%B8ad-Teensy-L%C3%B8ader)
