@@ -5,7 +5,7 @@
 
 # Examples 
 1. [Quick Start Guide](https://github.com/moffenzeefmodular/stargazer/blob/master/STARGAZERQUICKSTART.pdf)
-2. [Videø Example](https://youtu.be/u42P-welrYo)
+2. [Videø Example](https://youtu.be/7SNkj7-g4-4)
 3. [Audiø Example](https://soundcloud.com/moffenzeef-modular/stargazer-audi-dem)
 
 # The Guts øf Stargazer  
